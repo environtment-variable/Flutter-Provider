@@ -38,7 +38,10 @@ class CartPage extends StatelessWidget {
                               width: 52,
                               height: 52,
                               color: Colors.teal.shade50,
-                              child: const Icon(Icons.inventory_2, color: Colors.teal),
+                              child: const Icon(
+                                Icons.inventory_2,
+                                color: Colors.teal,
+                              ),
                             ),
                           ),
                         ),
@@ -51,7 +54,10 @@ class CartPage extends StatelessWidget {
                           onPressed: () {
                             cart.removeAt(index);
                           },
-                          icon: const Icon(Icons.delete_outline, color: Colors.red),
+                          icon: const Icon(
+                            Icons.delete_outline,
+                            color: Colors.red,
+                          ),
                           label: const Text(
                             'Hapus',
                             style: TextStyle(color: Colors.red),
